@@ -6,6 +6,7 @@ return [
      * default
      * govuk
      * bulma
+     * bootstrap
      */
     'template' => 'default',
 ];

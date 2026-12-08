@@ -41,6 +41,7 @@ The following templates are provided for out-of-the-box finding:
 * `default` => Unformatted; a good basis for full customisation
 * `govuk` => Designed for use with the [GOV.UK Laravel](https://github.com/AnthonyEdmonds/govuk-laravel) library
 * `bulma` => Designed for use with the [Bulma](https://bulma.io) CSS framework
+* `bootstrap` Designed for use with the [Bootstrap 4](https://getbootstrap.com/) CSS framework
 
 ## Upgrading from v5
 
